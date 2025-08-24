@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+    fiap-web:
+        build: .
+            context: ./dir
+            dockerfile: Dockerfile-alternate
+            args:
+                versao: 1
+        ports:
+            - "8080:80"
+    fiap-image1:
+        image: fiap-image1
